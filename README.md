@@ -7,8 +7,7 @@ Gamma GLM for claim severity, limited fluctuation credibility weighting to handl
 modestly-sized book honestly, rate-level balancing, and a full chain ladder reserving
 exercise alongside the pricing.
 
-**[View the live interactive dashboard →](https://YOURUSERNAME.github.io/motor-insurance-pricing-model/Motor_Portfolio_Dashboard.html)**
-*(replace YOURUSERNAME once GitHub Pages is enabled — see repo settings)*
+**[View the live interactive dashboard →](https://carol-ke.github.io/motor-insurance-pricing-model/Motor_Portfolio_Dashboard.html)**
 
 > All data in this project is synthetically generated. No real policyholder, client,
 > or claims data is used anywhere.
